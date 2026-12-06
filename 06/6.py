@@ -158,7 +158,7 @@ def part2(data):
     assert abs(ans.y - int(ans.y + 0.5)) < 1e-10, ans
 
     # put the answer in a format that adventofcode would (probably?) like better
-    return f'{int(ans.x)},{int(ans.y)}'
+    return f'{int(ans.x + 0.5)},{int(ans.y + 0.5)}'
 
 def mogrify(line):
     vtx, connections = line.split('-')
